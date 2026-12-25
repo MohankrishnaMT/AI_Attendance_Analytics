@@ -1,9 +1,33 @@
+# Dependencies & build output
 node_modules/
 dist/
+
+# Environment files (keep examples)
 .env
+.env.*
+!.env.example
+
+# Python environments & caches
 .venv/
 venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.coverage
+htmlcov/
+
+# Local databases & SQLite sidecar files
 *.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor & OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

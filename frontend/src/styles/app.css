@@ -592,6 +592,17 @@ input,textarea,select,[contenteditable="true"]{caret-color:auto}
 .filter-field{display:flex;flex-direction:column;gap:4px}
 .filter-label{font-size:10px;font-weight:700;letter-spacing:.9px;text-transform:uppercase;color:#7b8a82;padding-left:2px;line-height:1.1}
 :root[data-theme="dark"] .filter-label{color:#86a099}
+
+/* Match all page header & toolbar action buttons to rounded pill filter style */
+.heading-actions .primary,.heading-actions .outline,.heading-actions .link-button,
+.ai-header-actions .outline,.ai-header-actions .status-pill,
+.upload-row .outline,.upload-row .upload-box{border-radius:999px !important;height:36px;padding:0 16px;font-size:13px;font-weight:500;display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}
+.heading-actions .outline,.heading-actions .link-button,.ai-header-actions .outline,.upload-row .outline{background:#f8faf8;border:1px solid #dce4dd;color:#3d4e47;transition:background .15s,border-color .15s,color .15s}
+.heading-actions .outline:hover,.heading-actions .link-button:hover,.ai-header-actions .outline:hover,.upload-row .outline:hover{background:#eef3ef;border-color:#c2d2c7;color:#172126}
+.heading-actions .primary{font-weight:600;box-shadow:0 1px 3px rgba(23,111,101,.24)}
+.ai-header-actions .status-pill{height:32px;padding:0 13px;font-size:12px}
+:root[data-theme="dark"] .heading-actions .outline,:root[data-theme="dark"] .heading-actions .link-button,:root[data-theme="dark"] .ai-header-actions .outline,:root[data-theme="dark"] .upload-row .outline{background:#101b1f;border-color:#2b4047;color:#dce9e5}
+:root[data-theme="dark"] .heading-actions .outline:hover,:root[data-theme="dark"] .heading-actions .link-button:hover,:root[data-theme="dark"] .ai-header-actions .outline:hover,:root[data-theme="dark"] .upload-row .outline:hover{background:#1c2d33;border-color:#3c5861;color:#fff}
 .filter-search-pill{display:inline-flex;align-items:center;gap:8px;height:36px;min-width:250px;padding:0 15px;background:#f8faf8;border:1px solid #dce4dd;border-radius:999px;color:#5f7068;transition:border-color .15s,box-shadow .15s}
 .filter-search-pill.compact-period{min-width:170px}
 .filter-search-pill:focus-within{border-color:#176f65;box-shadow:0 0 0 2px rgba(23,111,101,.14);background:#fff}

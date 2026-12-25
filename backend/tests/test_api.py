@@ -395,7 +395,7 @@ class AttendanceApiTests(unittest.TestCase):
             self.assertEqual(s_check.description, "Monthly active employee count")
 
             # Verify ownership isolation helper rejects another user with 404
-            from app.routes_ai import _get_owned_session
+            from app.routes.ai_routes import _get_owned_session
             with self.assertRaises(HTTPException) as ctx:
                 _get_owned_session(db, s.id, other_obj)
             self.assertEqual(ctx.exception.status_code, 404)

@@ -463,9 +463,9 @@ function frame(content, page) {
         <button type="submit" class="primary">Send →</button>
       </form>
     </div>
-    <button type="button" class="ai-fab ai-fab-img" data-action="open-ai" title="Ask AI HR Assistant" aria-label="Ask AI HR Assistant"><img src="/ai-chat-icon.png" alt="AI HR Assistant" draggable="false"></button>`;
+    <button type="button" class="ai-fab ai-fab-img" data-action="open-ai" title="Ask AI HR Assistant" aria-label="Ask AI HR Assistant"><img src="/images/ai-chat-icon.png" alt="AI HR Assistant" draggable="false"></button>`;
   const userDropup = `<div class="sidebar-user-wrap"><div id="user-dropup" class="user-dropup" role="menu" hidden><button type="button" role="menuitem" class="user-dropup-item" data-action="view-profile"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></svg><span>Profile</span></button><button type="button" role="menuitem" class="user-dropup-item" data-action="change-password"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>Change password</span></button><div class="user-dropup-sep"></div><button type="button" role="menuitem" class="user-dropup-item user-dropup-danger" data-action="logout">${logoutIcon}<span>Sign out</span></button></div><button type="button" class="sidebar-user sidebar-user-trigger" data-action="toggle-user-menu" aria-haspopup="menu" aria-expanded="false" title="${esc(user?.name || 'HR User')} (${esc(user?.role || 'HR')})"><div class="avatar">${esc((user?.name || 'HR').split(' ').map(x => x[0]).join('').slice(0, 2))}</div><div class="sidebar-user-meta"><strong>${esc(user?.name || 'HR User')}</strong><small>${esc(user?.role || 'HR')}</small></div></button></div>`;
-  return `<div class="shell${sidebarCollapsed ? ' sidebar-collapsed' : ''}${page === 'AI HR Assistant' ? ' page-ai' : ''}${page === 'AI HR Assistant' && aiFullscreen ? ' ai-expanded' : ''}"><aside class="sidebar"><div class="sidebar-top"><div class="brand brand-card" title="MouriTech"><img class="brand-logo-icon" src="/mouritech-icon.png" alt="MouriTech"><img class="brand-wordmark-img brand-full" src="/mouritech-wordmark.png" alt="MOURI TECH"></div></div><div class="workspace-tag">EMPLOYEE ANALYTICS</div><nav>${visibleLinks.map(n => `<a href="${n === 'Dashboard' ? '/' : '/' + routeSlug(n)}" class="${page === n ? 'active' : ''}" title="${n}" aria-label="${n}">${navIcon(n)}<span class="nav-label">${n}</span></a>`).join('')}</nav>${userDropup}</aside><main class="main"><header class="topbar"><div class="topbar-left"><button type="button" class="sidebar-toggle-btn" data-action="toggle-sidebar" title="Open or close sidebar" aria-label="Toggle sidebar">${toggleIcon}</button><div class="crumb">${page.toUpperCase()}</div></div><div class="top-actions"><button type="button" class="theme-toggle-btn" data-action="toggle-theme" title="${theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}" aria-label="${theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}">${themeIcon(theme === 'dark')}</button><button type="button" class="signout-btn" data-action="logout" title="Sign out and return to login page">${logoutIcon}<span>Sign out</span></button><div class="top-date">${new Intl.DateTimeFormat('en', { weekday:'short', month:'short', day:'numeric' }).format(new Date())}</div></div></header><div class="content">${content}</div></main>${fab}</div>`;
+  return `<div class="shell${sidebarCollapsed ? ' sidebar-collapsed' : ''}${page === 'AI HR Assistant' ? ' page-ai' : ''}${page === 'AI HR Assistant' && aiFullscreen ? ' ai-expanded' : ''}"><aside class="sidebar"><div class="sidebar-top"><div class="brand brand-card" title="MouriTech"><img class="brand-logo-icon" src="/images/mouritech-icon.png" alt="MouriTech"><img class="brand-wordmark-img brand-full" src="/images/mouritech-wordmark.png" alt="MOURI TECH"></div></div><div class="workspace-tag">EMPLOYEE ANALYTICS</div><nav>${visibleLinks.map(n => `<a href="${n === 'Dashboard' ? '/' : '/' + routeSlug(n)}" class="${page === n ? 'active' : ''}" title="${n}" aria-label="${n}">${navIcon(n)}<span class="nav-label">${n}</span></a>`).join('')}</nav>${userDropup}</aside><main class="main"><header class="topbar"><div class="topbar-left"><button type="button" class="sidebar-toggle-btn" data-action="toggle-sidebar" title="Open or close sidebar" aria-label="Toggle sidebar">${toggleIcon}</button><div class="crumb">${page.toUpperCase()}</div></div><div class="top-actions"><button type="button" class="theme-toggle-btn" data-action="toggle-theme" title="${theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}" aria-label="${theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}">${themeIcon(theme === 'dark')}</button><button type="button" class="signout-btn" data-action="logout" title="Sign out and return to login page">${logoutIcon}<span>Sign out</span></button><div class="top-date">${new Intl.DateTimeFormat('en', { weekday:'short', month:'short', day:'numeric' }).format(new Date())}</div></div></header><div class="content">${content}</div></main>${fab}</div>`;
 }
 
 function heading(eyebrow, title, desc, action = '') {
@@ -1002,8 +1002,8 @@ function login() {
       <div class="art-orbit"></div>
       <div class="login-hero">
         <div class="login-brand-stacked" aria-label="MouriTech">
-          <img class="login-brand-stack-icon" src="/mouritech-icon.png" alt="MouriTech">
-          <img class="login-brand-stack-wordmark" src="/mouritech-wordmark.png" alt="MOURI TECH">
+          <img class="login-brand-stack-icon" src="/images/mouritech-icon.png" alt="MouriTech">
+          <img class="login-brand-stack-wordmark" src="/images/mouritech-wordmark.png" alt="MOURI TECH">
         </div>
         <span class="login-tag">EMPLOYEE ANALYTICS PLATFORM</span>
         <h1>Make every<br>workday count.</h1>
@@ -1816,6 +1816,9 @@ async function init() {
       localStorage.setItem('attendance_user', JSON.stringify(fresh));
       user = fresh;
     } catch {}
+    if (localStorage.getItem('attendance_token') && location.pathname !== '/') {
+      history.replaceState({}, '', '/');
+    }
   }
   render();
 }

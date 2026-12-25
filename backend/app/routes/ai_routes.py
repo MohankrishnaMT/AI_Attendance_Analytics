@@ -9,9 +9,9 @@ from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from .database import get_db
-from .models import AIChatMessage, AIChatSession, User
-from .schemas.ai_schemas import (
+from ..database import get_db
+from ..models import AIChatMessage, AIChatSession, User
+from ..schemas.ai_schemas import (
     AIChatMessageOut,
     AIChatRequest,
     AIChatResponse,
@@ -20,8 +20,8 @@ from .schemas.ai_schemas import (
     AIChatUpdate,
     AIStatusResponse,
 )
-from .services.ai_data_service import build_hr_context
-from .services.ai_service import OllamaUnavailableError, build_follow_ups, generate_chat_reply, get_ai_status, get_config
+from ..services.ai_data_service import build_hr_context
+from ..services.ai_service import OllamaUnavailableError, build_follow_ups, generate_chat_reply, get_ai_status, get_config
 
 
 def _parse_json_list(raw: str | None) -> list[str]:

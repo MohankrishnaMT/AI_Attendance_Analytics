@@ -1188,6 +1188,6 @@ def audit_logs(
     ]
 
 
-from .routes_ai import create_ai_router  # noqa: E402
+from .routes.ai_routes import create_ai_router  # noqa: E402
 
 app.include_router(create_ai_router(auth_user))
