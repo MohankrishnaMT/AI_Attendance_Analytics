@@ -27,7 +27,7 @@ Open http://localhost:5173. The local backend stores data in `backend/attendance
 ## Demo access
 
 - Email: `admin@demo.com`
-- Password: `Demo123!`
+- Password: `Admin#123`
 
 Set `DEMO_PASSWORD` before the first backend start to use a different local demo password. Set `JWT_SECRET` to a long random value outside local development.
 
